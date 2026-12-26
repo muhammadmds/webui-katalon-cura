@@ -1,0 +1,15 @@
+{
+  "name": "webui-katalon-cura",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "mocha \"test/**/*.test.js\""
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "mocha": "11.7.5",
+    "selenium-webdriver": "4.38.0"
+  }
+}
